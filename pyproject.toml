@@ -1,0 +1,16 @@
+[project]
+name = "tanzania-waterpoint-functionality-prediction"
+version = "0.1.0"
+description = "Predict functionality of Tanzanian water points (functional / needs repair / non-functional)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "lightgbm>=4.7.0",
+    "matplotlib>=3.11.2",
+    "optuna>=5.1.0",
+    "pandas>=3.1.2",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.18.1",
+    "seaborn>=0.13.2",
+    "xgboost>=3.4.1",
+]
